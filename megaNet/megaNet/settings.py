@@ -85,13 +85,15 @@ WSGI_APPLICATION = 'megaNet.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'megaNet',
-        'USER': 'postgres',
-        'PASSWORD': '123456',
-        'HOST': 'localhost',
+        'NAME': 'meganet_db',
+        'USER': 'admin',
+        'PASSWORD': 'XTgTwbsP9PDELs86yfAsBTDx1QuQGcg6',
+        'HOST': 'dpg-d28c5795pdvs738ea140-a.oregon-postgres.render.com',
         'PORT': '5432',
     }
 }
+
+# postgresql://admin:XTgTwbsP9PDELs86yfAsBTDx1QuQGcg6@dpg-d28c5795pdvs738ea140-a.oregon-postgres.render.com/meganet_db
 
 REST_FRAMEWORK = {
     # 'DEFAULT_AUTHENTICATION_CLASSES': (
